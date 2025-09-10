@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kalkulator Parkir</title>
+    <link rel="stylesheet" href="tugas.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Biaya Parkir</h1>
+      <p>
+        Masukkan jumlah jam parkir untuk setiap kendaraan (pisahkan dengan koma)
+      </p>
+
+      <label>Jam Parkir Motor:</label>
+      <input type="text" id="motorHours" placeholder="contoh: 1,2,3" />
+
+      <label>Jam Parkir Mobil:</label>
+      <input type="text" id="carHours" placeholder="contoh: 1,2" />
+
+      <button onclick="calculateTotal()">Hitung Total Pendapatan</button>
+
+      <div class="output">
+        <p><strong>Total Pendapatan Parkir:</strong></p>
+        <p id="result">Rp 0</p>
+      </div>
+    </div>
+    <script src="tugas.js"></script>
+  </body>
+</html>
